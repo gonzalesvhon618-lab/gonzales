@@ -1,0 +1,10 @@
+name_vldg = input("Enter your name: ")
+age_vldg = input("Enter your age: ")
+course_vldg = input("Enter your course: ")
+university_vldg = input("Enter your university: ")
+
+print("\n----- STUDENT PROFILE -----")
+print("Name:", name_vldg)
+print("Age:", age_vldg)
+print("Course:", course_vldg)
+print("University:", university_vldg)
